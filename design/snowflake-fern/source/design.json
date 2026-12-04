@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "coaster",
+      "label": "coaster",
+      "cells": [
+        {
+          "id": "coaster",
+          "target": "coaster",
+          "order": 0,
+          "path": "design/snowflake-fern/source/parts/coaster/000-coaster.py",
+          "sha256": "b9895b1cc3571d2625f420aae1454822c685e3664fd712e80482d8b246d20577"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "coaster",
+      "target": "coaster",
+      "label": "密枝雪花杯垫",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "cf9950eb10b059dfb21d563c5e60c3dc927becee9122f74c1a5c3c14f3c49a0c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-12-03T11:10:31.100Z",
+  "parameters": {
+    "coaster": {
+      "diameter_mm": 150,
+      "thickness_mm": 4,
+      "centre_hole_diameter_mm": 9.76
+    }
+  }
+}

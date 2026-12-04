@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "coaster",
+      "label": "coaster",
+      "cells": [
+        {
+          "id": "coaster",
+          "target": "coaster",
+          "order": 0,
+          "path": "design/snowflake-round-paddle/source/parts/coaster/000-coaster.py",
+          "sha256": "1026837adbb0ec03e6b95b5785d209c6b19541692bcaa71535d31fe01e97499c"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "coaster",
+      "target": "coaster",
+      "label": "圆头宽枝雪花杯垫",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "a54fc36ec1f1ea25e2db1772b8df4cd80189c784f3b7acd987bec7c12bf183d4",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-12-03T11:10:45.452Z",
+  "parameters": {
+    "coaster": {
+      "diameter_mm": 150,
+      "thickness_mm": 4
+    }
+  }
+}

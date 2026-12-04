@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "coordinateFrame": "makit-world-z-up",
+  "placements": {
+    "snowflake-floral": {
+      "positionMm": [
+        -90,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-crystal": {
+      "positionMm": [
+        90,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-fern": {
+      "positionMm": [
+        270,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-angular": {
+      "positionMm": [
+        450,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-fine": {
+      "positionMm": [
+        -90,
+        -180,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-spiky": {
+      "positionMm": [
+        90,
+        -180,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-feather": {
+      "positionMm": [
+        270,
+        -180,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-hexagon": {
+      "positionMm": [
+        450,
+        -180,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-ring-branch": {
+      "positionMm": [
+        -90,
+        -360,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-petal-fern": {
+      "positionMm": [
+        90,
+        -360,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-round-paddle": {
+      "positionMm": [
+        270,
+        -360,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    },
+    "snowflake-rosette-fern": {
+      "positionMm": [
+        450,
+        -360,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    }
+  },
+  "fits": [],
+  "steps": [],
+  "updatedAt": "2026-12-03T07:12:59.591Z"
+}

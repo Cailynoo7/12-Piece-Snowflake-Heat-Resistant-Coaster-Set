@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "file": "generated/exec-3c7a9958-e572-4d22-a0f8-bd80b517447c.png",
+      "sha256": "f303cd814235f33e0fee042c2f956c9c60ecce4444f0df337093b8a543725a9a",
+      "bytes": 1762069,
+      "addedAt": "2026-12-03T11:11:47.295Z",
+      "share": false
+    },
+    {
+      "file": "new-batch-inventory.json",
+      "sha256": "7591d5bba529a0230deebbc083fc77a685da129d7797ff9cd040664649ec999b",
+      "bytes": 1358,
+      "addedAt": "2026-12-03T05:56:44.456Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T050625383Z-1-image.png",
+      "sha256": "901070ee17bdd150f1eb97d0e12a646874ae235672a6f6e3ed513da93b87a325",
+      "bytes": 44163,
+      "addedAt": "2026-12-03T05:06:25.387Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T052732946Z-1-image.png",
+      "sha256": "fb525236b06f324046c96cf6633e82060e922bd7fa0d2fd43d7f6bf59a6078f4",
+      "bytes": 29192,
+      "addedAt": "2026-12-03T05:27:38.414Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T053129935Z-1-image.png",
+      "sha256": "f444f9c29b706f0b7f973296fd487cd0894ce8e4ff490a99900f2f969fb326e9",
+      "bytes": 27870,
+      "addedAt": "2026-12-03T05:31:33.544Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T053806666Z-1-image.png",
+      "sha256": "301dd20b9e75213f524a4602c1ae5c966819c3c8d2165d86af0c4f12d2242b8f",
+      "bytes": 24762,
+      "addedAt": "2026-12-03T05:38:10.679Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T054830555Z-1-image.png",
+      "sha256": "5b601734df211aac4a1d1bbc7bf182d12c02bd3c2236004938caddb0bbf46e64",
+      "bytes": 25527,
+      "addedAt": "2026-12-03T05:48:36.311Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T055514904Z-1-image.png",
+      "sha256": "c426fc45e81e5906e0748c5831861eef323a931f8c3c5e7d06aa559d41da91d1",
+      "bytes": 24246,
+      "addedAt": "2026-12-03T05:55:40.125Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T055514904Z-2-image.png",
+      "sha256": "782d0f7e441e3cfed325e27814b251fb73f8ec26aee79c90c7597637743cff56",
+      "bytes": 25205,
+      "addedAt": "2026-12-03T05:55:40.125Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T055514904Z-3-image.png",
+      "sha256": "2499d50ba47cd3614f0eef5dd00de10b5f45cc55e28a1a278b15353747c6a751",
+      "bytes": 21398,
+      "addedAt": "2026-12-03T05:55:40.126Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T055514904Z-4-image.png",
+      "sha256": "2499d50ba47cd3614f0eef5dd00de10b5f45cc55e28a1a278b15353747c6a751",
+      "bytes": 21398,
+      "addedAt": "2026-12-03T05:55:40.126Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T055514904Z-5-image.png",
+      "sha256": "0a328bab8fc70521b082587587ba1a2af29b16ea44877e38a0dec9383e98a085",
+      "bytes": 21473,
+      "addedAt": "2026-12-03T05:55:40.126Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T055514904Z-6-image.png",
+      "sha256": "0a328bab8fc70521b082587587ba1a2af29b16ea44877e38a0dec9383e98a085",
+      "bytes": 21473,
+      "addedAt": "2026-12-03T05:55:40.126Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T055514904Z-7-image.png",
+      "sha256": "e188acc89d3a5e61f1e33430ff92a5bd19694c6b2c7295b1730ecabe50b2e3dd",
+      "bytes": 21492,
+      "addedAt": "2026-12-03T05:55:40.126Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T055514904Z-8-image.png",
+      "sha256": "e188acc89d3a5e61f1e33430ff92a5bd19694c6b2c7295b1730ecabe50b2e3dd",
+      "bytes": 21492,
+      "addedAt": "2026-12-03T05:55:40.126Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T065520031Z-1-image.png",
+      "sha256": "38443cc1b5b699051d357831d61ad80e70fd7100cac051363bb31a403c09d0e0",
+      "bytes": 165141,
+      "addedAt": "2026-12-03T06:55:24.460Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261203T065520031Z-2-image.png",
+      "sha256": "4c2106c8e95fc5024a1122cd9d9a24e884d891954c538ed027337ea14181d530",
+      "bytes": 231209,
+      "addedAt": "2026-12-03T06:55:24.460Z",
+      "share": false
+    }
+  ]
+}

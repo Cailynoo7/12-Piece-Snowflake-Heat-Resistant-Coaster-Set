@@ -1,0 +1,86 @@
+{
+  "requirements": {
+    "product_class": {
+      "value": "mechanical",
+      "source": "user"
+    },
+    "purpose": {
+      "value": "十二款雪花杯垫",
+      "source": "user"
+    },
+    "diameter_mm": {
+      "value": 150,
+      "source": "user"
+    },
+    "design_direction": {
+      "value": "按保留的上传参考图细致重建六款：花叶菱形、圆润枝杈、密集羽状侧枝、八向直角分叉、六向菱形尖端细枝、密尖多层放射冰晶；保持参考外边缘、孔隙与分叉比例；新增两款按20261203T055514904Z上传的前两张蓝底白色雪花：羽叶放射款、六角环菱形尖端款；新增圆环粗枝、花瓣镂空羽枝、圆头宽枝、八向花芯羽枝四款，按20261203T065520031Z两张图片的四种图案重建",
+      "source": "user"
+    },
+    "thickness_mm": {
+      "value": 4,
+      "source": "default"
+    },
+    "manufacturing_method": {
+      "value": "fdm",
+      "source": "default"
+    },
+    "material": {
+      "value": "PETG",
+      "source": "default"
+    },
+    "construction": {
+      "value": "一体镂空、上下平整，无需装配",
+      "source": "default"
+    },
+    "new_batch_selection": {
+      "value": "前两张蓝底白色雪花",
+      "source": "user"
+    },
+    "display_layout": {
+      "value": "全部十二款分三排排列",
+      "source": "user"
+    },
+    "floral_branch_symmetry": {
+      "value": "第一款由两种分支组成，每种四支；同种四支完全一致，每支沿自身中线左右对称；轮廓及侧面曲线平滑，消除低分辨率参考造成的细微凹凸和不对称",
+      "source": "user"
+    },
+    "crystal_branch_symmetry": {
+      "value": "第二款为同一种分支重复六支；六支完全一致，每支沿自身中线左右对称；轮廓及侧面曲线平滑，消除低分辨率参考造成的细微凹凸及不对称",
+      "source": "user"
+    },
+    "fern_angular_branch_symmetry": {
+      "value": "第三款及第四款按同类母枝镜像、旋转复制重建，同类分支完全一致，各分支沿自身中线对称；第三款轮廓平滑，第四款保留直线与大折角，去除像素微凹凸",
+      "source": "user"
+    },
+    "fine_spiky_branch_symmetry": {
+      "value": "第五、六款按对称母枝及原有旋转规律重建，同类分支完全一致、沿自身中线左右对称，去除像素微凹凸；第五款保留细直枝、圆头及菱形端，第六款保留多层冰晶结构和十二个自身对称的菱形孔，大小分支最外端均修圆",
+      "source": "user"
+    },
+    "spiky_two_branch_families": {
+      "value": "第六款由大、小两种分支构成，每种六支完全一致，每支沿自身中线左右对称；大小分支最外端各三个尖角全部改为圆角，减少扎手风险",
+      "source": "user"
+    },
+    "spiky_terminal_radius_mm": {
+      "value": 1.5,
+      "source": "default"
+    },
+    "spiky_inner_diamond_symmetry": {
+      "value": "第六款最内部十二个菱形孔，每个孔自身沿长中线和短中线镜像对称，十二孔形状完全一致，按原有旋转规律重复",
+      "source": "user"
+    },
+    "spiky_inner_diamond_dimensions": {
+      "value": {
+        "long_diagonal_mm": 18.2,
+        "short_diagonal_mm": 6.6,
+        "centre_radius_mm": 19.8,
+        "offset_from_large_branch_deg": 13.9
+      },
+      "source": "default"
+    },
+    "seven_to_eleven_symmetry": {
+      "value": "第七到第十一款按第二款的方法，以自身左右对称的母枝按原有角度旋转复制，同类分支完全一致；孔洞先由对称半孔镜像构建再复制，去除像素造成的细微凹凸，保留各款曲线、直线和主要折角风格",
+      "source": "user"
+    }
+  },
+  "open_questions": []
+}

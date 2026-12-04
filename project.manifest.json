@@ -1,0 +1,13 @@
+{
+  "formatVersion": 4,
+  "name": "雪花杯垫",
+  "title": "12-Piece Snowflake Heat-Resistant Coaster Set",
+  "summary": "A 12-piece snowflake-shaped heat-resistant mat set that protects your table from hot cups and dishes while adding a decorative winter touch.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "QY G"
+    }
+  ],
+  "artifacts": "rebuild"
+}

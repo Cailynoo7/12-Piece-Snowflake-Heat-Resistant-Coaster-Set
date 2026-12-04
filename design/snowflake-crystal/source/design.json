@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "coaster",
+      "label": "coaster",
+      "cells": [
+        {
+          "id": "coaster",
+          "target": "coaster",
+          "order": 0,
+          "path": "design/snowflake-crystal/source/parts/coaster/000-coaster.py",
+          "sha256": "911382c7e0db685eb590d21c9eafc643a845e404eab49793456033a01f521749"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "coaster",
+      "target": "coaster",
+      "label": "六向圆润枝杈雪花杯垫",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "e7fecb07cd69e61dd9bb1bc3e5f49c85cb1c9ca3f4906eb97e7b44069b7a4fc0",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-12-03T11:10:30.625Z",
+  "parameters": {
+    "coaster": {
+      "diameter_mm": 150,
+      "thickness_mm": 4,
+      "centre_hole_diameter_mm": 8
+    }
+  }
+}

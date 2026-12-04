@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "coaster",
+      "label": "coaster",
+      "cells": [
+        {
+          "id": "coaster",
+          "target": "coaster",
+          "order": 0,
+          "path": "design/snowflake-spiky/source/parts/coaster/000-coaster.py",
+          "sha256": "b93fdc30cb5d8bd0743ceff85d130e895a99c17ab5534d33c5b520907739d236"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "coaster",
+      "target": "coaster",
+      "label": "双母枝圆端冰晶雪花杯垫",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "04f75fc87e0de3b34f8fa51f8e2712fd6f4249cfc09d51e5c361ab13f8fa1714",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-12-03T11:10:32.289Z",
+  "parameters": {
+    "coaster": {
+      "diameter_mm": 150,
+      "thickness_mm": 4,
+      "terminal_round_radius_mm": 1.5,
+      "inner_diamond_long_diagonal_mm": 18.2,
+      "inner_diamond_short_diagonal_mm": 6.6,
+      "inner_diamond_centre_radius_mm": 19.8,
+      "inner_diamond_offset_deg": 13.9
+    }
+  }
+}

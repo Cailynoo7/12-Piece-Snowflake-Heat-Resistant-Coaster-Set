@@ -1,0 +1,221 @@
+{
+  "version": 2,
+  "artifact_level": "compatible_set",
+  "deliverable_intent": "printable_part",
+  "summary": "十二款参考图片的150毫米雪花杯垫",
+  "required_interfaces": [
+    {
+      "id": "cup_support",
+      "kind": "contact_surface",
+      "description": "上下平整的4毫米厚杯垫，最大尖端跨度150毫米",
+      "source": "user_requested",
+      "required": true
+    }
+  ],
+  "external_references": [
+    {
+      "id": "snowflake_reference",
+      "source": "user_requested",
+      "description": "两款雪花外形参考",
+      "path": "product/references/uploads/20261203T050625383Z-1-image.png"
+    },
+    {
+      "id": "fern_reference",
+      "source": "user_requested",
+      "description": "六向密集羽状侧枝雪花参考",
+      "path": "product/references/uploads/20261203T052732946Z-1-image.png"
+    },
+    {
+      "id": "angular_reference",
+      "source": "user_requested",
+      "description": "八向直角分叉雪花",
+      "path": "product/references/uploads/20261203T053129935Z-1-image.png"
+    },
+    {
+      "id": "fine_reference",
+      "source": "user_requested",
+      "description": "六向菱形尖端细线雪花参考",
+      "path": "product/references/uploads/20261203T053806666Z-1-image.png"
+    },
+    {
+      "id": "spiky_reference",
+      "source": "user_requested",
+      "description": "密尖多层放射冰晶雪花参考",
+      "path": "product/references/uploads/20261203T054830555Z-1-image.png"
+    },
+    {
+      "id": "feather_reference",
+      "source": "user_requested",
+      "description": "羽叶放射雪花杯垫参考",
+      "path": "product/references/uploads/20261203T055514904Z-1-image.png"
+    },
+    {
+      "id": "hexagon_reference",
+      "source": "user_requested",
+      "description": "六角环菱形尖端雪花杯垫参考",
+      "path": "product/references/uploads/20261203T055514904Z-2-image.png"
+    },
+    {
+      "id": "four_batch_reference_1",
+      "source": "user_requested",
+      "description": "圆环粗枝雪花参考",
+      "path": "product/references/uploads/20261203T065520031Z-1-image.png"
+    },
+    {
+      "id": "four_batch_reference_2",
+      "source": "user_requested",
+      "description": "花瓣镂空、圆头宽枝、八向花芯羽枝三款参考",
+      "path": "product/references/uploads/20261203T065520031Z-2-image.png"
+    }
+  ],
+  "cad": {
+    "requirement": "required",
+    "designs": [
+      {
+        "role": "floral_coaster",
+        "design_id": "snowflake-floral",
+        "description": "花叶菱形雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "snowflake_reference"
+        ]
+      },
+      {
+        "role": "crystal_coaster",
+        "design_id": "snowflake-crystal",
+        "description": "六向枝杈雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "snowflake_reference"
+        ]
+      },
+      {
+        "role": "fern_coaster",
+        "design_id": "snowflake-fern",
+        "description": "密枝六向雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "fern_reference"
+        ]
+      },
+      {
+        "role": "angular_coaster",
+        "design_id": "snowflake-angular",
+        "description": "八向直角分叉雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "angular_reference"
+        ]
+      },
+      {
+        "role": "fine_coaster",
+        "design_id": "snowflake-fine",
+        "description": "六向菱形细枝雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "fine_reference"
+        ]
+      },
+      {
+        "role": "spiky_coaster",
+        "design_id": "snowflake-spiky",
+        "description": "密尖多层冰晶雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "spiky_reference"
+        ]
+      },
+      {
+        "role": "feather_coaster",
+        "design_id": "snowflake-feather",
+        "description": "羽叶放射雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "feather_reference"
+        ]
+      },
+      {
+        "role": "hexagon_coaster",
+        "design_id": "snowflake-hexagon",
+        "description": "六角环菱形尖端雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "hexagon_reference"
+        ]
+      },
+      {
+        "role": "ring_branch_coaster",
+        "design_id": "snowflake-ring-branch",
+        "description": "圆环粗枝款雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "four_batch_reference_1"
+        ]
+      },
+      {
+        "role": "petal_fern_coaster",
+        "design_id": "snowflake-petal-fern",
+        "description": "花瓣镂空羽枝款雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "four_batch_reference_2"
+        ]
+      },
+      {
+        "role": "round_paddle_coaster",
+        "design_id": "snowflake-round-paddle",
+        "description": "圆头宽枝款雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "four_batch_reference_2"
+        ]
+      },
+      {
+        "role": "rosette_fern_coaster",
+        "design_id": "snowflake-rosette-fern",
+        "description": "八向花芯羽枝款雪花杯垫",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "cup_support"
+        ],
+        "reference_ids": [
+          "four_batch_reference_2"
+        ]
+      }
+    ]
+  },
+  "open_questions": []
+}
